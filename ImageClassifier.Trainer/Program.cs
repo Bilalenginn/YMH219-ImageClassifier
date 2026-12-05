@@ -14,6 +14,10 @@ catch (Exception ex) when (ex is DirectoryNotFoundException || ex is IOException
 {
     Console.WriteLine($"HATA: {ex.Message}");
 }
+catch (Exception ex)
+{
+    Console.WriteLine($"Beklenmeyen hata: {ex.GetType().Name} - {ex.Message}");
+}
 
 Console.WriteLine("\nBitti. Kapatmak için bir tuşa basın.");
 Console.ReadKey();
