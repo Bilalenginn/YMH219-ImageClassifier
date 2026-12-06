@@ -2,15 +2,15 @@
 
 Eğitilmiş bir ML.NET modeliyle çiçek fotoğraflarını sınıflandıran Windows Forms uygulaması. Kullanıcı bir görüntü seçer, uygulama görüntüyü gösterir ve tahmin edilen sınıfı güven skoruyla birlikte listeler.
 
-**Öğrenci:** AD SOYAD
-**Öğrenci No:** ÖĞRENCİ NUMARASI
-**Ders:** YMH219 - Nesne Tabanlı Programlama (Ek Uygulama Ödevi 7)
+**Öğrenci:** Bilal Engin
+
+
 
 ## Ekran Görüntüleri
 
-| Tek görüntü tahmini | Klasör tahmini |
+| Tek görüntü tahmini | Sonuçlar |
 |---|---|
-| ![Tek görüntü](docs/screenshot1.png) | ![Klasör tahmini](docs/screenshot2.png) |
+|<img width="445" height="317" alt="image1" src="https://github.com/user-attachments/assets/07a719b1-36cc-4c57-a2d7-c0f0aabb9093" />|<img width="229" height="257" alt="image2" src="https://github.com/user-attachments/assets/faa87102-ec6d-4956-8d9a-3b647284d273" />|
 
 ## Proje Amacı
 
