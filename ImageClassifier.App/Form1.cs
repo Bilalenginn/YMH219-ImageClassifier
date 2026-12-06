@@ -250,7 +250,7 @@ public partial class Form1 : Form
         using var dlg = new SaveFileDialog
         {
             Filter = "CSV (*.csv)|*.csv",
-            FileName = "tahmin_sonuclari.csv"
+            FileName = "tahmin_sonuclari.csv
         };
         if (dlg.ShowDialog(this) != DialogResult.OK) return;
 
