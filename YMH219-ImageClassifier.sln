@@ -5,6 +5,8 @@ VisualStudioVersion = 17.11.35327.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Trainer", "ImageClassifier.Trainer\ImageClassifier.Trainer.csproj", "{EA5290C5-2F5C-4576-A228-2CAACF850AFA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.App", "ImageClassifier.App\ImageClassifier.App.csproj", "{67B9E228-D840-461D-875D-ECFAB644C212}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{EA5290C5-2F5C-4576-A228-2CAACF850AFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EA5290C5-2F5C-4576-A228-2CAACF850AFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EA5290C5-2F5C-4576-A228-2CAACF850AFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67B9E228-D840-461D-875D-ECFAB644C212}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67B9E228-D840-461D-875D-ECFAB644C212}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67B9E228-D840-461D-875D-ECFAB644C212}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67B9E228-D840-461D-875D-ECFAB644C212}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
